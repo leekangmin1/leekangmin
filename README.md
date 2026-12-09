@@ -7,11 +7,11 @@
 <br/>
 
 <img src="https://img.shields.io/badge/Unity_6-000000?style=flat-square&logo=unity&logoColor=white"/>
-<img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white"/>
+<img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
 <img src="https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white"/>
 <img src="https://img.shields.io/badge/Aseprite-7D929E?style=flat-square&logo=aseprite&logoColor=white"/>
-<img src="https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white"/>
-<img src="https://img.shields.io/badge/Illustrator-FF9A00?style=flat-square&logo=adobeillustrator&logoColor=white"/>
+<img src="https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Illustrator-FF9A00?style=flat-square"/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
 
@@ -43,7 +43,7 @@ now       : 2D 도트 액션 2종 개발 중 + 팀 프로젝트 UI·캐릭터 �
 
 <!-- 스크린샷/GIF 넣는 자리: ![경공](images/gyeonggong.gif) -->
 
-| | |
+| 항목 | 내용 |
 |---|---|
 | **장르** | 2D 도트 스테이지형 액션 + 보스전 |
 | **엔진** | Unity 6.3 (URP 2D) |
@@ -64,7 +64,7 @@ now       : 2D 도트 액션 2종 개발 중 + 팀 프로젝트 UI·캐릭터 �
 
 <!-- ![SWEEP UP](images/sweepup.gif) -->
 
-| | |
+| 항목 | 내용 |
 |---|---|
 | **장르** | 고난도 물리 등반 (2D 도트) |
 | **엔진** | Unity 6.3 (URP 2D, Physics2D) |
@@ -133,10 +133,10 @@ now       : 2D 도트 액션 2종 개발 중 + 팀 프로젝트 UI·캐릭터 �
 
 <div align="center">
 
-<a href="mailto:여기에_이메일"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="여기에_포트폴리오_URL"><img src="https://img.shields.io/badge/Portfolio-8EA373?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-<a href="여기에_비헨스_URL"><img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white"/></a>
-<a href="https://github.com/leekangmin1/-_-"><img src="https://img.shields.io/badge/Full_Portfolio-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<!-- 주소를 넣은 뒤 주석 해제: <a href="mailto:여기에_이메일"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a> -->
+<!-- 주소를 넣은 뒤 주석 해제: <a href="여기에_포트폴리오_URL"><img src="https://img.shields.io/badge/Portfolio-8EA373?style=for-the-badge&logo=googlechrome&logoColor=white"/></a> -->
+<!-- 주소를 넣은 뒤 주석 해제: <a href="여기에_비헨스_URL"><img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white"/></a> -->
+<!-- 포트폴리오 저장소(-_-)에 내용을 올린 뒤 주석 해제: <a href="https://github.com/leekangmin1/-_-"><img src="https://img.shields.io/badge/Full_Portfolio-181717?style=for-the-badge&logo=github&logoColor=white"/></a> -->
 
 <br/><br/>
 
